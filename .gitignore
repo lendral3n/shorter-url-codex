@@ -1,0 +1,14 @@
+# Build and binary artifacts
+shorter-url
+*.out
+
+# Go build cache override
+.gocache/
+
+# Dependency / tooling caches
+bin/
+
+# Editor files
+.DS_Store
+.idea/
+.vscode/
